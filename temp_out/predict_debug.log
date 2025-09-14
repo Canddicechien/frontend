@@ -1,0 +1,9 @@
+2025-09-08 15:46:05,966 [INFO] Python: 3.10.16 | OpenCV: 4.11.0
+2025-09-08 15:46:06,024 [INFO] OS: macOS-10.16-x86_64-i386-64bit
+2025-09-08 15:46:06,025 [INFO] CWD: /Applications/XAMPP/xamppfiles/htdocs/前端
+2025-09-08 15:46:06,025 [INFO] Script: /Applications/XAMPP/xamppfiles/htdocs/前端/predict.py
+2025-09-08 15:46:06,025 [INFO] In: uploads_1/深蹲示範.jpg
+2025-09-08 15:46:06,025 [INFO] Model: /Applications/XAMPP/xamppfiles/htdocs/前端/models/DeepSquat.pt
+2025-09-08 15:46:06,025 [INFO] Out dir: /Applications/XAMPP/xamppfiles/htdocs/前端/temp_out
+2025-09-08 15:46:06,025 [INFO] Log: /Applications/XAMPP/xamppfiles/htdocs/前端/temp_out/predict_debug.log
+2025-09-08 15:46:07,324 [INFO] 讀到圖片：1024x683
