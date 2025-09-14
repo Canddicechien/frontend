@@ -12,7 +12,7 @@ os.environ["MPLCONFIGDIR"] = "/tmp"
 logging.getLogger().setLevel(logging.ERROR)
 warnings.filterwarnings("ignore")
 
-# ===== 參數判斷 =====
+# ===== 參數判斷 =====P
 if len(sys.argv) < 3:
     print("用法：python predict.py <image_or_video_path> <exercise_name>")
     sys.exit(2)

@@ -62,7 +62,7 @@ echo "連線成功";
 <!-- InstanceBeginEditable name="head" --><body>
     
     <div style="display: flex; justify-content: center; gap: 20px; margin-top: 40px;">
-        <a href="../login.php" style="
+        <a href="login.php" style="
             display: inline-block;
             width: 120px;
             height: 120px;

@@ -32,15 +32,15 @@
     <h1>7大動作評分檢測系統</h1>
 
     <nav>
-        <a href="/前端/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
-        <a href="/前端/DeepSquat.php">深蹲</a>&nbsp;|&nbsp;<!-- 照片上傳、影片上傳 -->
-        <a href="/前端/HardleStep.php">跨欄</a>&nbsp;|&nbsp;
-        <a href="/前端/lnlineLunge.php">直線前蹲</a>&nbsp;|&nbsp;
-        <a href="/前端/ShoulderMobility.php">肩部活動</a>&nbsp;|&nbsp;
-        <a href="/前端/ActiveStraight_LegRaise.php">主膝式台腿</a>&nbsp;|&nbsp;
-        <a href="/前端/TrunkStabilityPush-up.php">軀幹穩定伏地挺身</a>&nbsp;|&nbsp;
-        <a href="/前端/RotaryStability.php">軀幹穩定性</a>&nbsp;|&nbsp;
-        <a href="/前端/admin_1.php">管理員後台</a>
+        <a href="/frontend/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
+        <a href="/frontend/DeepSquat.php">深蹲</a>&nbsp;|&nbsp;<!-- 照片上傳、影片上傳 -->
+        <a href="/frontend/HardleStep.php">跨欄</a>&nbsp;|&nbsp;
+        <a href="/frontend/lnlineLunge.php">直線前蹲</a>&nbsp;|&nbsp;
+        <a href="/frontend/ShoulderMobility.php">肩部活動</a>&nbsp;|&nbsp;
+        <a href="/frontend/ActiveStraight_LegRaise.php">主膝式台腿</a>&nbsp;|&nbsp;
+        <a href="/frontend/TrunkStabilityPush-up.php">軀幹穩定伏地挺身</a>&nbsp;|&nbsp;
+        <a href="/frontend/RotaryStability.php">軀幹穩定性</a>&nbsp;|&nbsp;
+        <a href="/frontend/admin_1.php">管理員後台</a>
     </nav>
 	
 <!-- TemplateBeginEditable name="head" -->
