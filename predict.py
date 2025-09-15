@@ -140,6 +140,7 @@ def process_image(path):
     print(f"信心值/準確率：{conf:.2f}")
 
 # ===== 影片處理流程（儲存 FSM 骨架圖）=====
+# ===== 影片處理流程（儲存 FSM 骨架圖）=====
 def process_video(path):
     cap = cv2.VideoCapture(path)
     if not cap.isOpened():
@@ -201,7 +202,18 @@ def process_video(path):
 
     cap.release()
     pose.close()
+
     print(f"✅ 已成功儲存 5 張 FSM 骨架圖：{list(saved_imgs.keys())}")
+
+    # === 新增：輸出代表骨架圖路徑，給 PHP 抓 ===
+    if "3" in saved_imgs:  # 最佳代表圖
+        print(f"SKELETON_PATH: {os.path.join(out_dir, f'{stem}_fsm_stage3.png')}")
+    elif "2" in saved_imgs:
+        print(f"SKELETON_PATH: {os.path.join(out_dir, f'{stem}_fsm_stage2.png')}")
+    elif "1" in saved_imgs:
+        print(f"SKELETON_PATH: {os.path.join(out_dir, f'{stem}_fsm_stage1.png')}")
+    else:
+        print("SKELETON_PATH: ")
 
 
 # ===== 進入點 =====

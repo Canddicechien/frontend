@@ -48,7 +48,7 @@ echo "連線成功";
     <h1>7大動作評分檢測系統</h1>
 
     <nav>
-        <a href="/frontend/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
+        <a href="/frontend/home/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
         <a href="/frontend/DeepSquat.php">深蹲</a>&nbsp;|&nbsp;<!-- 照片上傳、影片上傳 -->
         <a href="/frontend/HardleStep.php">跨欄</a>&nbsp;|&nbsp;
         <a href="/frontend/lnlineLunge.php">直線前蹲</a>&nbsp;|&nbsp;
@@ -62,7 +62,7 @@ echo "連線成功";
 <!-- InstanceBeginEditable name="head" --><body>
     
     <div style="display: flex; justify-content: center; gap: 20px; margin-top: 40px;">
-        <a href="login.php" style="
+        <a href="/frontend/home/login.php" style="
             display: inline-block;
             width: 120px;
             height: 120px;
@@ -75,7 +75,7 @@ echo "連線成功";
             border-radius: 10px;
         ">登入</a>
 
-        <a href="../register.php" style="
+        <a href="/frontend/home/registration.php" style="
             display: inline-block;
             width: 120px;
             height: 120px;
@@ -88,7 +88,7 @@ echo "連線成功";
             border-radius: 10px;
         ">註冊</a>
 
-        <a href="../profile.php" style="
+        <a href="/frontend/home/userdata.php" style="
             display: inline-block;
             width: 120px;
             height: 120px;
@@ -101,7 +101,7 @@ echo "連線成功";
             border-radius: 10px;
         ">個人資料</a>
 
-        <a href="../history.php" style="
+        <a href="/frontend/home/history.php" style="
             display: inline-block;
             width: 120px;
             height: 120px;

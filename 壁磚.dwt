@@ -32,7 +32,7 @@
     <h1>7大動作評分檢測系統</h1>
 
     <nav>
-        <a href="/frontend/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
+        <a href="/frontend/home/home.php">首頁</a>&nbsp;|&nbsp;<!-- 登入、註冊、個人資料、歷史紀錄 -->
         <a href="/frontend/DeepSquat.php">深蹲</a>&nbsp;|&nbsp;<!-- 照片上傳、影片上傳 -->
         <a href="/frontend/HardleStep.php">跨欄</a>&nbsp;|&nbsp;
         <a href="/frontend/lnlineLunge.php">直線前蹲</a>&nbsp;|&nbsp;
