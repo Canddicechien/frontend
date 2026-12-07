@@ -1,0 +1,30 @@
+1. 把整個專案資料夾放到 C:\xampp\htdocs，並將資料夾命名為 test_frontend
+   （網頁中的連結以 /test_frontend/ 為路徑）
+
+2.
+新電腦、新伺服器裝好 MySQL / phpMyAdmin 後：
+
+進入 phpMyAdmin。
+
+先在「資料庫」頁籤建立一個新的資料庫，名稱設為 project_db（與程式設定相同）。
+
+建好後點進 project_db。
+
+上方切到 「匯入（Import）」 分頁。
+
+按「選擇檔案」，選專案中的 project_db.sql。
+
+下面格式維持 SQL，其他先不用改，按 「執行」。
+
+匯入成功後，左邊就會看到 actions、users 兩個空的資料表。
+
+3. 設定 Python 路徑
+   打開 upload_1.php，找到 $python = "python";
+   改成已安裝 ultralytics、mediapipe、opencv-python 的 Python 執行檔路徑，
+   例如 Anaconda 環境中的 python.exe。
+
+4. 設定 OpenAI API 金鑰（AI 文字回饋功能）
+   打開 gpt_feedback.php，把第 3 行的 '輸入API' 換成你自己的 OpenAI API 金鑰。
+   金鑰只能留在自己的電腦，不要寫進說明檔，也不要上傳到 GitHub。
+
+5. 主頁 http://127.0.0.1/test_frontend/home/home.php

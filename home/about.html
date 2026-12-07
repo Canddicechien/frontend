@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>系統介紹</title>
+<style>
+:root{
+    --purple: #3b2f66;
+    --green-dark: #0b4a45;
+    --accent: #0c524b;
+    --light-bg: #e8f0f1;
+}
+
+body{
+    margin:0;
+    font-family: "PingFang TC", sans-serif;
+    background: var(--light-bg);
+    color:#333;
+}
+
+/* ======================= NAVBAR ======================= */
+.topbar{
+    position:fixed;
+    top:0; left:0;
+    width:100%;
+    background: linear-gradient(90deg,var(--purple),#3a3a66);
+    padding:18px 24px;
+    border-bottom:6px solid #114f47;
+    z-index:100;
+}
+.nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.logo{
+    font-size:27px;
+    font-weight:700;
+    color:#dceceb;
+}
+.menu{
+    display:flex;
+    gap:28px;
+    align-items:center;
+}
+.menu a{
+    color:#dceceb;
+    text-decoration:none;
+    padding:8px 6px;
+}
+.menu a:hover{opacity:0.8;}
+.dropdown{position:relative; cursor:pointer;}
+.dropdown-menu{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#4b5b73;
+    padding:10px 0;
+    border-radius:4px;
+    min-width:160px;
+    z-index:200;
+}
+.dropdown-menu a{
+    display:block;
+    color:#cfe8e3;
+    padding:8px 16px;
+    text-decoration:none;
+}
+.dropdown-menu a:hover{background:#3a4560;}
+.dropdown.open .dropdown-menu{display:block;}
+
+/* ======================= CONTENT ======================= */
+.container{
+    max-width:1200px;
+    margin:120px auto 50px;
+    padding:20px;
+}
+.section{
+    background:white;
+    padding:28px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+.section h2{
+    font-size:28px;
+    margin-bottom:18px;
+    color:var(--green-dark);
+}
+.section p{
+    font-size:18px;
+    line-height:1.7;
+}
+.member-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.member{
+    background:#f6f7f8;
+    padding:16px 20px;
+    border-radius:10px;
+    flex:1 1 220px;
+    text-align:center;
+}
+.member h3{
+    margin:0 0 6px;
+    font-size:20px;
+    color:var(--accent);
+}
+.member p{
+    margin:0;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="nav">
+    <div class="logo">健身小能手</div>
+    <nav class="menu">
+      <a href="/test_frontend/home/home.php">首頁</a>
+      <a href="/test_frontend/home/about.html">關於我們</a>
+
+      <div class="dropdown">
+        <a class="drop-toggle">動作檢測 ▾</a>
+        <div class="dropdown-menu">
+          <a href="/test_frontend/DeepSquat.php">深蹲</a>
+          <a href="/test_frontend/HurdleStep.php">跨欄</a>
+          <a href="/test_frontend/InlineLunge.php">直線前蹲</a>
+          <a href="/test_frontend/ShoulderMobility.php">肩部活動</a>
+          <a href="/test_frontend/ActiveStraight_LegRaise.php">主動直膝抬腿</a>
+          <a href="/test_frontend/TrunkStabilityPush_up.php">軀幹穩定伏地挺身</a>
+          <a href="/test_frontend/RotaryStability.php">軀幹穩定性</a>
+          
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <a class="drop-toggle">用戶 ▾</a>
+        <div class="dropdown-menu">
+          <a href="/test_frontend/history.php">歷史紀錄</a>
+          <a href="/test_frontend/account.php">我的帳戶</a>
+          <a href="#" id="logoutBtn">登出</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="section">
+    <h2>系統介紹</h2>
+    <p>
+      現今隨著運動意識逐漸提升，運動前的動作評估日益重要。不僅有助於確保良好的動作型態，還可確保身體功能足以應對運動的負荷。本研究目的為開發一款運動前姿勢評估平台，讓使用者上傳影像後獲取即時辨識結果報告。該平台將整合Mediapipe機器學習框架與影像處理技術，透過人體骨架資訊自動分析使用者的姿勢，提供準確的評估與建議。透過標準示範資料庫的參考與比對，系統能夠提升姿勢辨識的精確度與可靠性，幫助使用者在運動前了解自身動作表現，降低運動傷害風險。該平台可應用於運動訓練、健康監測及運動科學研究，並將持續累積功能性動作檢測姿勢評估資料庫，以改善未來的辨識與追蹤模型。預期結果：可應用於教育、自主動作檢測和運動科學研究上，並且將持續建立功能性動作檢測數據庫，儲存大量資料以利後續辨識與追蹤模型之建立。
+    </p>
+  </div>
+</div>
+
+<script>
+  // 登出按鈕
+  document.getElementById("logoutBtn").addEventListener("click", ()=>{
+    localStorage.setItem("isLoggedIn","false");
+    window.location.href = "login.php";
+  });
+
+  // Dropdown 控制
+  document.querySelectorAll(".dropdown > a").forEach(btn=>{
+    btn.addEventListener("click", function(e){
+      e.preventDefault();
+      const parent = this.parentElement;
+      parent.classList.toggle("open");
+      document.querySelectorAll(".dropdown").forEach(d=>{
+        if(d!==parent) d.classList.remove("open");
+      });
+    });
+  });
+  document.addEventListener("click", function(e){
+    if(!e.target.closest(".dropdown")){
+      document.querySelectorAll(".dropdown").forEach(d=>d.classList.remove("open"));
+    }
+  });
+</script>
+
+</body>
+</html>

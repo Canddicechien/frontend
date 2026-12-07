@@ -1,0 +1,4 @@
+# Runtime uploads and analysis output (contain user photos/videos)
+uploads_1/
+temp_out/
+.DS_Store
