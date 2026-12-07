@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Pages that start with HTML but use the .php extension are PHP, not Hack
+*.php linguist-language=PHP
